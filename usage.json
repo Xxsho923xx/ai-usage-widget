@@ -1,0 +1,13 @@
+{
+  "updated_at": "2026-12-16T23:53:19+09:00",
+  "services": [
+    {
+      "name": "Muse",
+      "weekly_used_percent": 90,
+      "weekly_remaining_percent": 10,
+      "reset_at": "2026-12-21T09:51:00+09:00",
+      "additional_tokens_remaining": "2B",
+      "additional_tokens_used_percent": 0
+    }
+  ]
+}
